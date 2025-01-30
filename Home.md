@@ -1,1 +1,3 @@
-Welcome to the neo4j wiki!
+Home
+
+This is a change to the home page.
